@@ -96,7 +96,7 @@ async function main() {
           tutorProfile: {
             create: {
               bio: `Salam, mən ${fName} ${lName}. ${randomSubjName} üzrə tədrislə məşğulam.`,
-              experienceYears: Math.floor(Math.random() * 12 + 2), pricePerHour: 30 + Math.random() * 220, lat, lng, locationString: region.name, isVerified: Math.random() > 0.5, smartScore: 3.5 + Math.random() * 1.5,
+              experienceYears: Math.floor(Math.random() * 12 + 2), pricePerHour: Math.floor(30 + Math.random() * 220), lat, lng, locationString: region.name, isVerified: Math.random() > 0.5, smartScore: 3.5 + Math.random() * 1.5,
               subjects: { connect: { id: subjectMap[randomSubjName].id } }
             }
           }

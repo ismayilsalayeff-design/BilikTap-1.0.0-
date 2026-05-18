@@ -30,7 +30,7 @@ model TutorProfile {
   
   bio             String
   experienceYears Int      @default(0)
-  pricePerHour    Float    @default(0)
+  pricePerHour    Int      @default(0)
   
   lat             Float?
   lng             Float?
